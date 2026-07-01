@@ -1,0 +1,13 @@
+# Virtual environment
+project/
+
+# API keys
+.env
+
+# Chroma database
+data/chroma_db/
+
+# Python cache
+__pycache__/
+
+*.pyc
